@@ -1,0 +1,1 @@
+In this booklet, we collect material about data structures and, in particular, how to program them in Smalltalk.
