@@ -1,9 +1,3 @@
-For the visitor:
-- [ ] inline asSlotDescriptor
-- [ ] review *all* names
-- [ ] depths should be computed on the go instead of at initialisation
-- [ ] try to organise each outliner in three different zones
-
 <div align="center">
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">
   <img alt="Creative Commons License" style="border-width:0" 
