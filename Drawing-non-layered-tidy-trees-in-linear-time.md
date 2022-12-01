@@ -1,3 +1,4 @@
+The publication we head to understand and implement is:
 
 >van der Ploeg, A. (2014), *Drawing non-layered tidy trees in linear time*, Softw. Pract. Exper., 44, pages 1467– 1484, doi: [10.1002/spe.2213](https://doi.org/10.1002/spe.2213)
 
@@ -16,3 +17,7 @@ and horizontally,
 ![Horizontal tree](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-horizontal.svg)
 
 </div>
+
+## References
+
+For the C implementation we refer to https://github.com/massimo-nocentini/non-layered-tidy-trees.c and on the corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tidy-trees.lua, in turn.
