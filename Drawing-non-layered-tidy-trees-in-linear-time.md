@@ -24,13 +24,16 @@ and horizontally,
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutHighlightEmptyAreas.svg)
 
-# References
+# Implementation
 
 ## `non-layered-tidy-trees.c`
 
 For the C implementation we refer to https://github.com/massimo-nocentini/non-layered-tidy-trees.c. 
 
 ## `non-layered-tidy-trees.lua`
-and on the corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tidy-trees.lua, in turn. 
+
+The corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tidy-trees.lua, in turn. 
+
+## non-layered-tidy-trees.st
 
 Then, both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs the tests and exports pictures.
