@@ -18,6 +18,10 @@ and horizontally,
 
 </div>
 
-## References
+# Detecting empty areas
+
+![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutHighlightEmptyAreas.svg)
+
+# References
 
 For the C implementation we refer to https://github.com/massimo-nocentini/non-layered-tidy-trees.c and on the corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tidy-trees.lua, in turn. Then, both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs tests and exports pictures.
