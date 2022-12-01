@@ -26,6 +26,11 @@ and horizontally,
 
 # References
 
-## [`non-layered-tidy-trees.c`](https://github.com/massimo-nocentini/non-layered-tidy-trees.c`)
+## `non-layered-tidy-trees.c`
 
-For the C implementation we refer to https://github.com/massimo-nocentini/non-layered-tidy-trees.c and on the corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tidy-trees.lua, in turn. Then, both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs the tests and exports pictures.
+For the C implementation we refer to https://github.com/massimo-nocentini/non-layered-tidy-trees.c. 
+
+## `non-layered-tidy-trees.lua`
+and on the corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tidy-trees.lua, in turn. 
+
+Then, both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs the tests and exports pictures.
