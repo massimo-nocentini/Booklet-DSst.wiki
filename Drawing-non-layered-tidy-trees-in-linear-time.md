@@ -46,7 +46,7 @@ The corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tid
 
 ## `non-layered-tidy-trees.st`
 
-Then, both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs the tests and exports pictures. As required by the issue https://github.com/massimo-nocentini/non-layered-tidy-trees.st/issues/1, we are going to describe some possible paths.
+Then, both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs the tests and exports pictures.
 
 ## Interfacing components
 
