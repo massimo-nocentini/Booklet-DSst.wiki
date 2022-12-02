@@ -48,6 +48,8 @@ The corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tid
 
 Then, both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs the tests and exports pictures. As required by the issue https://github.com/massimo-nocentini/non-layered-tidy-trees.st/issues/1, we are going to describe some possible paths.
 
+## Interfacing components
+
 ### Abstract view
 
 Let $\mathcal{I}$ be the set of items that could appear in a tree layout and let $\mathcal{S} = \mathcal{I}^{*}$, namely $\mathcal{S} = \lbrace()\rbrace \cup \mathcal{I} \cup \left(\mathcal{I}\times\mathcal{I}\right) \cup \left(\mathcal{I}\times\mathcal{I}\times\mathcal{I}\right) \cup \cdots$, be the set of all the sequences of items.
