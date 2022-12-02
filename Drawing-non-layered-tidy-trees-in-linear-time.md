@@ -141,3 +141,6 @@ as required. The algorithm consumes such specification and produces coordinates 
 
 by the way, we have encountered this tree already in section [Detecting empty areas](#detecting-empty-areas).
 
+### `String`-oriented
+
+Another approach could be to produce a *string* representation of the specification, have a look at https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/lua-test-data/big-tree.lua for a big tree of around 25.000 nodes. The such a string has to be interpreted as a Lua chunk via the message `LibLua>>#luaL_loadstring:chunk:`, then proceed as usual.
