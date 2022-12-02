@@ -149,5 +149,5 @@ as required. The algorithm consumes such specification and produces coordinates 
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutHighlightEmptyAreas-clean.svg)
 
-by the way, we have encountered this tree already in [d](#detecting-empty-areas).
+by the way, we have encountered this tree already in section [Detecting empty areas](#detecting-empty-areas).
 
