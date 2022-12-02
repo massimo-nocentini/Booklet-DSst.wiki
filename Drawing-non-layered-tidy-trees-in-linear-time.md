@@ -36,17 +36,11 @@ where shapes highlighted in red are empty areas.
 
 # Implementation
 
-## `non-layered-tidy-trees.c`
+The implementation is split over the following components
 
-For the C implementation we refer to https://github.com/massimo-nocentini/non-layered-tidy-trees.c. 
-
-## `non-layered-tidy-trees.lua`
-
-The corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tidy-trees.lua, in turn. 
-
-## `non-layered-tidy-trees.st`
-
-Then, both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs the tests and exports pictures.
+- `non-layered-tidy-trees.c`, for the C implementation we refer to https://github.com/massimo-nocentini/non-layered-tidy-trees.c.
+- `non-layered-tidy-trees.lua`, the corresponding Lua layer https://github.com/massimo-nocentini/non-layered-tidy-trees.lua, in turn.
+- `non-layered-tidy-trees.st`, then both of them are used in https://github.com/massimo-nocentini/non-layered-tidy-trees.st which runs the tests and exports pictures.
 
 ## Interfacing components
 
