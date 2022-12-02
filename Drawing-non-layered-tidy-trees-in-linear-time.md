@@ -132,6 +132,8 @@ $$
 0\quad 0\quad 0\quad 2\quad 2\quad 3\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 7\quad 7\quad 8\quad 9\quad 10\quad 11\quad 12\quad 13\quad 5\quad 1\quad 4\quad 5\quad 6\quad 14
 $$
 
-as required. The algorithm consumes such specification and produces coordinates for us to position shapes as 
+as required. The algorithm consumes such specification and produces coordinates for us to position some shapes as an horizontally-oriented tree
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutHighlightEmptyAreas-clean.svg)
+
+
