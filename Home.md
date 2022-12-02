@@ -2,4 +2,4 @@
 
 ## Computational geometry
 
-### [[drawing-non-layered-tidy-trees-in-linear-time]]
+### [Drawing non layered tidy trees in linear time](drawing-non-layered-tidy-trees-in-linear-time)
