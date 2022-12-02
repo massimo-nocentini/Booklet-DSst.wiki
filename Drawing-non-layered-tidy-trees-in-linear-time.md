@@ -7,6 +7,7 @@ The publication subject of this page has the following reference
 which is the starting point to enhance our own Smalltalk implementation https://github.com/massimo-nocentini/Roassal3/blob/master/src/Roassal3-Layouts/RSVanDerPloegTreeLayout.class.st to be faster by coding the core algorithm direclty in C and using Lua as intermediate for both describing the tree nodes and interfacing with C.
 
 We represent the tree used in the paper as case study to spot the core points of the algorithms looks like either
+
 <div align="center">
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-vertical.svg)
 </div>
