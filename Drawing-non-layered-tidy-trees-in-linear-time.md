@@ -4,7 +4,7 @@ The publication subject of this page has the following reference
 
 >van der Ploeg, A. (2014), *Drawing non-layered tidy trees in linear time*, <br>Softw. Pract. Exper., 44, pages 1467– 1484, doi: [10.1002/spe.2213](https://doi.org/10.1002/spe.2213)
 
-and aims to enhance our own Smalltalk implementation https://github.com/massimo-nocentini/Roassal3/blob/master/src/Roassal3-Layouts/RSVanDerPloegTreeLayout.class.st to be faster by coding the core algorithm direclty in C and using Lua as intermediate for both describing the tree nodes and interfacing with C.
+which is the starting point to enhance our own Smalltalk implementation https://github.com/massimo-nocentini/Roassal3/blob/master/src/Roassal3-Layouts/RSVanDerPloegTreeLayout.class.st to be faster by coding the core algorithm direclty in C and using Lua as intermediate for both describing the tree nodes and interfacing with C.
 
 We represent the tree used in the paper as case study to spot the core points of the algorithms looks like either
 <div align="center">
