@@ -46,7 +46,7 @@ The implementation is split over the following components
 
 As required by the issue https://github.com/massimo-nocentini/non-layered-tidy-trees.st/issues/1, we try to answer in the following subsections.
 
-### Abstract view
+### Memory chunks
 
 Let $\mathcal{I}$ be the set of items that could appear in a tree layout and let $\mathcal{S} = \mathcal{I}^{*}$, namely $\mathcal{S} = \lbrace()\rbrace \cup \mathcal{I} \cup \left(\mathcal{I}\times\mathcal{I}\right) \cup \left(\mathcal{I}\times\mathcal{I}\times\mathcal{I}\right) \cup \cdots$, be the set of all the sequences of items.
 
@@ -88,11 +88,7 @@ $$
 \ldots\quad\left|c_{j-1}\right| \quad {p_{j-1,1}} \quad {p_{j-1,2}}  \quad\ldots  \quad {p_{j-1,\left|c_{j-1}\right|}}\quad 0\quad\left|c_{j+1}\right| \quad {p_{j+1,1}} \quad {p_{j+1,2}}  \quad\ldots 
 $$
 
-because $\left|()\right| = 0$.
-
-### Concrete view
-
-Let consider the following specification given in the Lua language,
+because $\left|()\right| = 0$. Now let consider the following specification given in the Lua language,
 ```lua
 local spec = {
 		
