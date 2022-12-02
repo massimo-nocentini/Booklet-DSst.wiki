@@ -11,11 +11,6 @@ We represent the tree used in the paper as case study to spot the core points of
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-vertical.svg)
 
-</div>
-
-if oriented vertically, or
-
-<div align="center">
 
 ![Horizontal tree](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-horizontal.svg)
 
