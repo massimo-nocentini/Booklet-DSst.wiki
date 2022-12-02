@@ -26,9 +26,13 @@ if oriented horizontally. According to the issue https://github.com/Klortho/d3-f
 
 show the fix of such a patch.
 
-# Detecting empty areas
+## Detecting empty areas
+
+During the computation, the algorithm allows us to collect pairs of nodes that belongs to different *contours* of subtrees. Such pairs can be used to detect empty areas within the whole tree; for the sake of clarity, consider the following tree
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutHighlightEmptyAreas.svg)
+
+where shapes highlighted in red are empty areas.
 
 # Implementation
 
