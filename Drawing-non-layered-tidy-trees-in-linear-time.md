@@ -143,4 +143,4 @@ by the way, we have encountered this tree already in section [Detecting empty ar
 
 ### `String`-oriented
 
-Another approach could be to produce a *string* representation of the specification, have a look at https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/lua-test-data/big-tree.lua for a big tree with 25416 nodes. The such a string has to be interpreted as a Lua chunk via the message `LibLua>>#luaL_loadstring:chunk:`, then proceed as usual.
+Another approach could be to produce a *string* representation of the specification, have a look at https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/lua-test-data/big-tree.lua for a big tree with 25416 nodes. The such a string has to be interpreted as a Lua chunk via the message `LibLua>>#luaL_loadstring:chunk:` available in https://github.com/massimo-nocentini/LibLua-st, then proceed as usual.
