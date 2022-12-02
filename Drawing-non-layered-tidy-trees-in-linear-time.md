@@ -150,3 +150,7 @@ Another approach could be to produce a *string* representation of the specificat
 ### Via Lua C API
 
 Finally, we can use again the FFI library https://github.com/massimo-nocentini/LibLua-st directly to build the specification table with the inner tables filled by the required values. Messages like `LibLua>>#lua:create:table:`, `LibLua>>#lua:set:field:` and more in general `LibLua>>#on:push:` are already provided by our own repo.
+
+# Acknowledgments
+
+Many thanks to [Richard Uttner](https://github.com/riuttner) for ideas, corrections and inspiration of fine tricks about optimizations.
