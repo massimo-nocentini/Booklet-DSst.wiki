@@ -58,7 +58,7 @@ Assume we have a sequence $s \in\mathcal{S}$ (because *order* matters in what fo
 In order to feed those values to the layout algorithm efficiently - and to get results back, efficiently as well - we describe a schema based on a flat array of $2n$ memory locations of `double` values with the following structure:
 
 $$
-w_{1}\quad h_{1}\quad w_{2}\quad h_{2}\quad \ldots\quad w_{n}\quad h_{n} 
+w_{1}\quad w_{2}\quad\ldots\quad w_{n} \quad h_{1}\quad h_{2} \ldots\quad h_{n} 
 $$
 
 that will be reused by the algorithm to provide the computed coordinates
