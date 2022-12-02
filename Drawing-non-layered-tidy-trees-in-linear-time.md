@@ -66,10 +66,12 @@ because with *one* `for` loop we can fill a [`tree_t`](https://github.com/massim
 That structure will be reused by the algorithm to provide the computed coordinates
 
 $$
-x_{1}\quad x_{2}\quad \ldots\ x_{n}\quad y_{1}\quad \quad y_{2}\quad \ldots\quad y_{n} 
+x_{1}\quad x_{2}\quad \ldots \quad x_{n}\quad y_{1}\quad y_{2}\quad \ldots\quad y_{n} 
 $$
 
-as required. Additionally, we have to allocate $n + k$ memory locations of `int` values to encode the tree relation defined by the $c_{j}$ sequences, where $j\in[1,n]$ and
+filled again at the cost of *one* `for` loop, as required. 
+
+Additionally, we have to allocate $n + k$ memory locations of `int` values to encode the tree relation defined by the $c_{j}$ sequences, where $j\in[1,n]$ and
 
 $$
 k = \sum_{r=1}^{n}{\left|c_{r}\right|}\,
