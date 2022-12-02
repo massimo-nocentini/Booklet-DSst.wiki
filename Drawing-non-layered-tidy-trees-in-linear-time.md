@@ -10,8 +10,6 @@ We represent the tree used in the paper as case study to spot the core points of
 <div align="center">
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-vertical.svg)
-
-
 ![Horizontal tree](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-horizontal.svg)
 
 </div>
