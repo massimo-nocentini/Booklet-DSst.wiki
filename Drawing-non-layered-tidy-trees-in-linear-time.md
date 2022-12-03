@@ -12,7 +12,11 @@ By using the specification
 
 we represent the tree used in the paper as case study to spot the core points of the algorithms looks like either
 
+<div align="center">
+
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-vertical.svg)
+
+</div>
 
 if oriented vertically, or
 
