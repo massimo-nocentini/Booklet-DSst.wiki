@@ -83,7 +83,7 @@ $$
 k = \sum_{r=1}^{n}{\left|c_{r}\right|}\,
 $$
 
-structured as follows
+structured as follows by collecting *indexes* of children of each item $i_{j}$,
 
 $$
 \left|c_{1}\right| \quad {p_{1,1}} \quad {p_{1,2}}  \quad\ldots \quad {p_{1,\left|c_{1}\right|}} \quad \left|c_{2}\right| \quad {p_{2,1}} \quad {p_{2,2}}  \quad\ldots  \quad {p_{2,\left|c_{2}\right|}} \quad \ldots \quad \left|c_{n}\right| \quad {p_{n,1}} \quad {p_{n,2}}  \quad\ldots  \quad {p_{n,\left|c_{n}\right|}} 
