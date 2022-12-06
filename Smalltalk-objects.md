@@ -1,6 +1,4 @@
-# Basics
-
-## `SmallFloat64`
+# `SmallFloat64`
 
 Interesting the test
 
