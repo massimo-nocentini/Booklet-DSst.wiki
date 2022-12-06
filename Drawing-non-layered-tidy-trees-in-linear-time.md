@@ -140,7 +140,7 @@ that is used in the current implementation. We can translate the values in the t
 for the sake of completeness, the tree's root is item $i_{15}$. So, widths and heights are readily encoded while the memory chunk for children lists looks like
 
 $$
-0\quad 0\quad 0\quad 2\quad 2\quad 3\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 7\quad 7\quad 8\quad 9\quad 10\quad 11\quad 12\quad 13\quad 5\quad 1\quad 4\quad 5\quad 6\quad 14
+0\quad 0\quad 0\quad 2\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 0\quad 7\quad 5\quad 2\quad 3\quad   7\quad 8\quad 9\quad 10\quad 11\quad 12\quad 13\quad  1\quad 4\quad 5\quad 6\quad 14
 $$
 
 as required. The algorithm consumes such specification and produces coordinates for us to position some shapes as an horizontally-oriented tree
