@@ -24,7 +24,7 @@ if oriented vertically, or
 
 if oriented horizontally. For the sake of completeness, the former layout is the solution of the following specification,
 
-![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-NonLayeredTidyTreesTest-vanDerPloegPaperTreeVertical.svg)
+![](https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/ExportMessagesAsSVGsTest-testNonLayeredTidyTrees-NonLayeredTidyTreesTest-vanDerPloegPaperTreeVertical.svg)
 
 given in the form of a Lua chunk.
 
