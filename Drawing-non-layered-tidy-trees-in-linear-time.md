@@ -92,17 +92,11 @@ $$
 provided that $c_{j} = \left(i_{p_{j, 1}}, i_{p_{j, 2}}, \ldots, i_{p_{j, \left|c_{j}\right|}}\right)$, hence $p_{q, r}\in[1, n]$ for all $q\in[1, n]$ and $r\in\left[1, \left|c_{q}\right|\right]$; in case of $c_{j} = ()$, then the corresponding memory locations reduces to just 
 
 $$
-\ldots\quad\left|c_{j-1}\right| \quad {p_{j-1,1}} \quad {p_{j-1,2}}  \quad\ldots  \quad {p_{j-1,\left|c_{j-1}\right|}}\quad|c_{j}|\quad\left|c_{j+1}\right| \quad {p_{j+1,1}} \quad {p_{j+1,2}}  \quad\ldots 
-$$ 
-
-which can be further simplified as
-
-$$
 \left|c_{1}\right| \quad\ldots\quad\left|c_{j-1}\right| \quad 0 \quad \left|c_{j+1}\right| \quad \ldots \quad \left|c_{n}\right| \quad
-\ldots \quad {p_{j-1,1}} \quad {p_{j-1,2}}  \quad\ldots  \quad {p_{j-1,\left|c_{j-1}\right|}}\quad 0\quad\left|c_{j+1}\right| \quad {p_{j+1,1}} \quad {p_{j+1,2}}  \quad\ldots 
+\ldots \quad {p_{j-1,1}} \quad {p_{j-1,2}}  \quad\ldots  \quad {p_{j-1,\left|c_{j-1}\right|}}\quad {p_{j+1,1}} \quad {p_{j+1,2}}  \quad\ldots 
 $$
 
-because $\left|()\right| = 0$. Now let consider the following specification given in the Lua language,
+where the function $|\cdot|:\mathcal{S}\rightarrow\mathbb{N}$ counts the items of the given sequence, $\left|()\right| = 0$ in particular. Now let consider the following specification given in the Lua language,
 ```lua
 local spec = {
 		
