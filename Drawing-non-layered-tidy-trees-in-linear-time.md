@@ -83,13 +83,13 @@ $$
 k = \sum_{r=1}^{n}{\left|c_{r}\right|}\,
 $$
 
-structured as follows by collecting *indexes* $p_{j, r}$ of children of each item $i_{j}$
+structured as follows by collecting *indexes* $p_{j, r}\in[1, n]$, for $r\in\left[1, \left|c_{q}\right|\right]$, of children of each item $i_{j}$
 
 $$
 \left|c_{1}\right| \quad \left|c_{2}\right| \quad \ldots \quad \left|c_{n}\right| \quad {p_{1,1}} \quad {p_{1,2}}  \quad\ldots \quad {p_{1,\left|c_{1}\right|}} \quad {p_{2,1}} \quad {p_{2,2}}  \quad\ldots  \quad {p_{2,\left|c_{2}\right|}} \quad \ldots \quad {p_{n,1}} \quad {p_{n,2}}  \quad\ldots  \quad {p_{n,\left|c_{n}\right|}} 
 $$
 
-provided that $c_{j} = \left(i_{p_{j, 1}}, i_{p_{j, 2}}, \ldots, i_{p_{j, \left|c_{j}\right|}}\right)$, hence $p_{q, r}\in[1, n]$ for all $q\in[1, n]$ and $r\in\left[1, \left|c_{q}\right|\right]$; in case of $c_{j} = ()$, then the corresponding memory locations reduces to just 
+provided that $c_{j} = \left(i_{p_{j, 1}}, i_{p_{j, 2}}, \ldots, i_{p_{j, \left|c_{j}\right|}}\right)$; in case of $c_{j} = ()$, then the corresponding memory locations reduces to just 
 
 $$
 \left|c_{1}\right| \quad\ldots\quad\left|c_{j-1}\right| \quad 0 \quad \left|c_{j+1}\right| \quad \ldots \quad \left|c_{n}\right| \quad
