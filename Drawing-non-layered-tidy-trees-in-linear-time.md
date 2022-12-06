@@ -98,7 +98,8 @@ $$
 which can be further simplified as
 
 $$
-\ldots\quad\left|c_{j-1}\right| \quad {p_{j-1,1}} \quad {p_{j-1,2}}  \quad\ldots  \quad {p_{j-1,\left|c_{j-1}\right|}}\quad 0\quad\left|c_{j+1}\right| \quad {p_{j+1,1}} \quad {p_{j+1,2}}  \quad\ldots 
+\left|c_{1}\right| \quad\ldots\quad\left|c_{j-1}\right| \quad 0 \quad \left|c_{j+1}\right| \quad \ldots \quad \left|c_{n}\right| \quad
+\ldots \quad {p_{j-1,1}} \quad {p_{j-1,2}}  \quad\ldots  \quad {p_{j-1,\left|c_{j-1}\right|}}\quad 0\quad\left|c_{j+1}\right| \quad {p_{j+1,1}} \quad {p_{j+1,2}}  \quad\ldots 
 $$
 
 because $\left|()\right| = 0$. Now let consider the following specification given in the Lua language,
