@@ -2,7 +2,7 @@
 
 ## Smalltalk
 
-### [Smalltalk objects](smalltalk-objects)
+### [Objects](smalltalk-objects)
 
 ## Computational geometry
 
