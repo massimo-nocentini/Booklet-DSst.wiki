@@ -32,7 +32,7 @@ show the fix of such a patch.
 
 |Compact|Depth gaps|Breadth gaps|Both gaps|
 |---|---|---|---|
-|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTreeFlatMemoryChunkUsingRoassalLayout-clean.svg)||||
+|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTreeFlatMemoryChunkUsingRoassalLayout-clean.svg)|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTreeFlatMemoryChunkUsingRoassalLayout-depthgaps.svg)|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTreeFlatMemoryChunkUsingRoassalLayout-breadthgaps.svg)|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTreeFlatMemoryChunkUsingRoassalLayout-depthgaps-breadthgaps.svg)|
 
 ## Detecting empty areas
 
