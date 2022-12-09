@@ -153,6 +153,10 @@ The following message shows how the abstract framework can be reified,
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-RSVanDerPloegLuaLineDrivenLayout-on-edges-.svg)
 
+On the biggest tree we possess we observe the following running times:
+
+![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTreeFlatMemoryChunkUsingRoassalLayoutBiggestTree.svg)
+
 ### Via `String` objects
 
 Another approach could be to produce a *string* representation of the specification, have a look at https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/lua-test-data/big-tree.lua for a big tree with 25416 nodes. Then such a string has to be interpreted as a Lua chunk via the message `LibLua>>#luaL_loadstring:chunk:` available in https://github.com/massimo-nocentini/LibLua-st, then proceed as usual.
