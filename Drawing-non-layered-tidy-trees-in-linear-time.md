@@ -8,15 +8,11 @@ which is the starting point to enhance our own Smalltalk class [`RSVanDerPloegTr
 
 We represent the tree used in the paper as case study to spot the core points of the algorithms looks like either
 
-|Vertically|Horizontally|
-|---|---|
-|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-vertical.svg)|![Horizontal tree](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-horizontal.svg)|
+|Spec|Vertically|Horizontally|
+|---|---|---|
+|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-vanDerPloegPaperTreeVertical.svg)|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-vertical.svg)|![Horizontal tree](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-horizontal.svg)|
 
-if oriented vertically or horizontally. For the sake of completeness, the former layout is the solution of the following specification,
-
-![](https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/ExportMessagesAsSVGsTest-testNonLayeredTidyTrees-NonLayeredTidyTreesTest-vanDerPloegPaperTreeVertical.svg)
-
-given in the form of a Lua chunk.
+if oriented vertically or horizontally.
 
 According to the issue https://github.com/Klortho/d3-flextree/issues/1, we take the same fix as done in https://github.com/Klortho/d3-flextree/blob/af196220927218bbe7ac6cad8e059f56430befb6/src/flextree.js#L242, so both
 
