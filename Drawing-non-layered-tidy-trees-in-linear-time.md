@@ -148,9 +148,8 @@ as required. The algorithm consumes such specification and produces coordinates 
 
 by the way, we have encountered this tree already in section [Detecting empty areas](#detecting-empty-areas).
 
-#### Under the hood
-
-The following test case shows how the abstract framework can be reified,
+#### [`RSVanDerPloegLuaLineDrivenLayout`](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/src-pharo/non-layered-tidy-trees-Roassal/RSVanDerPloegLuaLineDrivenLayout.class.st) class
+The following message shows how the abstract framework can be reified,
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-RSVanDerPloegLuaLineDrivenLayout-on-edges-.svg)
 
