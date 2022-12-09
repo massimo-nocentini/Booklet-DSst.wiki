@@ -34,7 +34,7 @@ According to the issue https://github.com/Klortho/d3-flextree/issues/1, we take 
 
 which is the representation of the following specification,
 
-![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-testTreeLayoutIssue.svg)
+![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-treeLayoutIssueLuaChunk.svg)
 
 and
 
@@ -42,7 +42,7 @@ and
 
 which is the representation of this second specification,
 
-![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-testTreeLayout1Issue.svg) 
+![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-treeLayoutIssue1LuaChunk.svg) 
 
 show the fix of such a patch.
 
