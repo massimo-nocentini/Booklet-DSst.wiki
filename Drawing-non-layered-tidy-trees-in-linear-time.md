@@ -8,21 +8,11 @@ which is the starting point to enhance our own Smalltalk class [`RSVanDerPloegTr
 
 We represent the tree used in the paper as case study to spot the core points of the algorithms looks like either
 
-<div align="center">
+|Vertically|Horizontally|
+|---|---|
+|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-vertical.svg)|![Horizontal tree](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-horizontal.svg)|
 
-![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-vertical.svg)
-
-</div>
-
-if oriented vertically, or
-
-<div align="center">
-
-![Horizontal tree](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTree-horizontal.svg)
-
-</div>
-
-if oriented horizontally. For the sake of completeness, the former layout is the solution of the following specification,
+if oriented vertically or horizontally. For the sake of completeness, the former layout is the solution of the following specification,
 
 ![](https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/ExportMessagesAsSVGsTest-testNonLayeredTidyTrees-NonLayeredTidyTreesTest-vanDerPloegPaperTreeVertical.svg)
 
