@@ -152,7 +152,7 @@ by the way, we have encountered this tree already in section [Detecting empty ar
 
 The following test case shows how the abstract framework can be reified,
 
-![](https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/ExportMessagesAsSVGsTest-testNonLayeredTidyTrees-NonLayeredTidyTreesTest-testTreeLayoutPaperTreeFlatMemoryChunk.svg)
+![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-RSVanDerPloegLuaLineDrivenLayout-on-edges-.svg)
 
 ### Via `String` objects
 
