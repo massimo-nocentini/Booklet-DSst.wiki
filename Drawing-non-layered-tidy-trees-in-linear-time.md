@@ -28,6 +28,12 @@ and
 
 show the fix of such a patch.
 
+## Gaps
+
+|Compact|Depth gaps|Breadth gaps|Both gaps|
+|---|---|---|---|
+|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutPaperTreeFlatMemoryChunkUsingRoassalLayout-clean.svg)||||
+
 ## Detecting empty areas
 
 During the computation, the algorithm allows us to collect pairs of nodes that belongs to different *contours* of subtrees. Such pairs can be used to detect empty areas within the whole tree; for the sake of clarity, consider the following tree
