@@ -28,10 +28,21 @@ if oriented horizontally. For the sake of completeness, the former layout is the
 
 given in the form of a Lua chunk.
 
-According to the issue https://github.com/Klortho/d3-flextree/issues/1, we take the same fix as done in https://github.com/Klortho/d3-flextree/blob/af196220927218bbe7ac6cad8e059f56430befb6/src/flextree.js#L242, so both layouts
+According to the issue https://github.com/Klortho/d3-flextree/issues/1, we take the same fix as done in https://github.com/Klortho/d3-flextree/blob/af196220927218bbe7ac6cad8e059f56430befb6/src/flextree.js#L242, so both
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutIssue.svg) 
-![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutIssue1.svg) 
+
+which is the representation of the following specification,
+
+![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-testTreeLayoutIssue.svg)
+
+and
+
+![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutIssue1.svg)
+
+which is the representation of this second specification,
+
+![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-testTreeLayout1Issue.svg) 
 
 show the fix of such a patch.
 
