@@ -36,11 +36,9 @@ According to the issue https://github.com/Klortho/d3-flextree/issues/1, we take 
 
 and
 
-![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutIssue1.svg)
-
-which is the representation of this second specification,
-
-![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-treeLayoutIssue1LuaChunk.svg) 
+|Spec|Layout|
+|---|---|
+|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-NonLayeredTidyTreesTest-treeLayoutIssue1LuaChunk.svg)|![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testTreeLayoutIssue1.svg)|
 
 show the fix of such a patch.
 
