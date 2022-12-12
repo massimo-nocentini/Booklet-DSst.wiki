@@ -58,12 +58,12 @@ As required by the issue https://github.com/massimo-nocentini/non-layered-tidy-t
 
 Let $\mathcal{I}$ be the set of items that could appear in a tree layout and let $\mathcal{S} = \mathcal{I}^{*}$, namely $\mathcal{S} = \lbrace()\rbrace \cup \mathcal{I} \cup \left(\mathcal{I}\times\mathcal{I}\right) \cup \left(\mathcal{I}\times\mathcal{I}\times\mathcal{I}\right) \cup \cdots$, be the set of all the sequences of items.
 
-Assume we have a sequence $s \in\mathcal{S}$ (because *order* matters in what follows) of $n$ nodes, lets define $s = \left(i_{1}, \ldots, i_{n}\right)$ where $i_{j}\in\mathcal{I}$ for all $j\in[1, n]$: the values $w_{j}, h_{j}, x_{j}, y_{j}\in\mathbb{R}$ and $c_{j}\in\mathcal{S}$ are important for us and they denote *width*, *height*, *abscissa*, *ordinate* and *children* of the item $i_{j}$, respectively.
+Assume we have a sequence $s \in\mathcal{S}$ (because *order* matters in what follows) of $n$ nodes, lets define $s = \left(i_{1}, \ldots, i_{n}\right)$ where $i_{j}\in\mathcal{I}$ for all $j\in[1, n]$: the values $w_{j}, h_{j}, m_{j}, x_{j}, y_{j}\in\mathbb{R}$ and $c_{j}\in\mathcal{S}$ are important for us and they denote *width*, *height*, *margin*, *abscissa*, *ordinate* and *children* of the item $i_{j}$, respectively.
 
-In order to feed those values to the layout algorithm efficiently and to get results back, efficiently as well, we describe a schema based on a flat array of $2n$ memory locations of `double` values with the following structure
+In order to feed those values to the layout algorithm efficiently and to get results back, efficiently as well, we describe a schema based on a flat array of $3\,n$ memory locations of `double` values with the following structure
 
 $$
-w_{1}\quad w_{2}\quad\ldots\quad w_{n} \quad h_{1}\quad h_{2} \quad \ldots\quad h_{n} 
+w_{1}\quad w_{2}\quad\ldots\quad w_{n} \quad h_{1}\quad h_{2} \quad \ldots\quad h_{n} \quad m_{1}\quad m_{2} \quad \ldots\quad m_{n} 
 $$
 
 because with *one* `for` loop we can fill a [`tree_t`](https://github.com/massimo-nocentini/non-layered-tidy-trees.c/blob/master/src/non-layered-tidy-trees.h) structure easily: let `i` be the variable of the `for` loop, so the width `w` is `m[i]` and the height `h` is `m[i + n]`, provided that `m` is the array of $2n$ `double` values. 
