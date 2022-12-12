@@ -66,7 +66,7 @@ $$
 w_{1}\quad w_{2}\quad\ldots\quad w_{n} \quad h_{1}\quad h_{2} \quad \ldots\quad h_{n} \quad m_{1}\quad m_{2} \quad \ldots\quad m_{n} 
 $$
 
-because with *one* `for` loop we can fill a [`tree_t`](https://github.com/massimo-nocentini/non-layered-tidy-trees.c/blob/master/src/non-layered-tidy-trees.h) structure easily: let `i` be the variable of the `for` loop, so the width `w` is `m[i]` and the height `h` is `m[i + n]`, provided that `m` is the array of $2n$ `double` values. 
+because with *one* `for` loop we can fill a [`tree_t`](https://github.com/massimo-nocentini/non-layered-tidy-trees.c/blob/master/src/non-layered-tidy-trees.h) structure easily: let `i` be the variable of the `for` loop, so the width `w` is `M[i]`, the height `h` is `M[i + n]` and the margin `m` is `M[i + 2*n]`, provided that `M` is the array of $3n$ `double` values. 
 
 That structure will be reused by the algorithm to provide the computed coordinates
 
