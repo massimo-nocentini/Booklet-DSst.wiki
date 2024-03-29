@@ -156,6 +156,61 @@ as required. The algorithm consumes such specification and produces coordinates 
 
 by the way, we have encountered this tree already in section [Detecting empty areas](#detecting-empty-areas).
 
+#### C# interface
+
+The previous example can be encoded using the C# language as follows:
+
+```c#
+internal class Program
+{
+    [DllImport("libnonlayeredtidytrees.so", EntryPoint = "layout_api")]
+    static extern void layout_api(int n, double[] wh, double[] whg, int[] children, int rooti,
+                    int vertically, int centeredxy, double x, double y);
+
+    private static void Main(string[] args)
+    {
+        int n = 15;
+
+        var wh = new double[] {
+            84.09333333333333, 328.0,185.94666666666663,88.696, 107.41600000000001 ,97.70400000000001,259.32,285.84000000000003,87.88000000000001,225.81333333333333,            186.0533333333333,178.34666666666666  ,161.56,255.19200000000004,337.8666666666666,
+            21.0, 32.9,21.0,25.0,25.0,25.0,21.0,21.0,21.0,21.0,21.0,21.0,25.0,25.0,46.0,
+            0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0};
+
+        var gap = new double[] { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 };
+
+        var children = new int[] { 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 5, 2, 3, 7, 8, 9, 10, 11, 12, 13, 1, 4, 5, 6, 14 };
+
+        layout_api(n, wh, gap, children, 14, 0, 1, 0, 0);
+
+        for (int i = 0; i < n; i++)
+        {
+            Console.WriteLine("{0}: {1} @ {2}", i, wh[i], wh[i + n]);
+        }
+    }
+}
+```
+Obtaining the output in the console as a sequence of points:
+```
+0: 379.9133333333333 @ 10.5
+1: 590.5626666666666 @ 20.025000000000002
+2: 519.536 @ 46.975
+3: 382.21466666666663 @ 33.5
+4: 391.57466666666664 @ 73.97500000000001
+5: 386.71866666666665 @ 102.97500000000002
+6: 722.7186666666666 @ 67.97500000000001
+7: 735.9786666666666 @ 88.97500000000001
+8: 636.9986666666667 @ 109.97500000000001
+9: 705.9653333333333 @ 130.97500000000002
+10: 686.0853333333333 @ 151.97500000000002
+11: 682.232 @ 172.97500000000002
+12: 673.8386666666667 @ 195.97500000000002
+13: 465.4626666666666 @ 131.97500000000002
+14: 168.9333333333333 @ 71.23750000000001
+```
+For the sake of clarity, the above code has been tested on Ubuntu using the `libnonlayeredtidytrees.so` shared library but we provide
+the counter part for Windows too (please check the artifacts of the latest successful Github workflow at https://github.com/massimo-nocentini/non-layered-tidy-trees.c/actions/workflows/main.yml). The code binds over the [`layout_api`](https://github.com/massimo-nocentini/non-layered-tidy-trees.c/blob/3f354cee2a1268473dafbed6c9fbfca95337b453/src/non-layered-tidy-trees.c#L465) function that
+is the API to use the algorithm.
+
 #### [`RSVanDerPloegLuaLineDrivenLayout`](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/src-pharo/non-layered-tidy-trees-Roassal/RSVanDerPloegLuaLineDrivenLayout.class.st) class
 The following message shows how the abstract framework can be reified,
 
