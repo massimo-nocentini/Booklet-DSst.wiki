@@ -1,0 +1,1 @@
+![](https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstTest-testBasicObjectsNotebook.svg)
