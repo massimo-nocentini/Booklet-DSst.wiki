@@ -1,8 +1,5 @@
 # Table of Contents
 
-## Smalltalk
-
-### [Objects](smalltalk-objects)
 
 ## Computational geometry
 
