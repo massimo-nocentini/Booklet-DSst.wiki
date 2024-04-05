@@ -1,1 +1,1 @@
-![fd](https://github.com/massimo-nocentini/Booklet-DSst/releases/latest/download/BookletDSstTest-testBasicObjectsNotebook.svg)
+https://github.com/massimo-nocentini/Booklet-DSst/releases/download/r8/BookletDSstTest-testBasicObjectsNotebook.svg
