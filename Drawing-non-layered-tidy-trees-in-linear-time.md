@@ -209,7 +209,75 @@ Obtaining the output in the console as a sequence of points:
 ```
 For the sake of clarity, the above code has been tested on Ubuntu using the `libnonlayeredtidytrees.so` shared library but we provide
 the counter part for Windows too (please check the artifacts of the latest successful Github workflow at https://github.com/massimo-nocentini/non-layered-tidy-trees.c/actions/workflows/main.yml). The code binds over the [`layout_api`](https://github.com/massimo-nocentini/non-layered-tidy-trees.c/blob/3f354cee2a1268473dafbed6c9fbfca95337b453/src/non-layered-tidy-trees.c#L465) function that
-is the API to use the algorithm.
+is the API to use the algorithm. Here is a complete C# interface:
+
+```c#
+private Dictionary<DiagramShape, Point> Layout(Dictionary<DiagramShape, List<DiagramShape>> children, Dictionary<DiagramShape, int> indexes, DiagramShape rootNode)
+{
+    int n = indexes.Count();
+
+    var wh = new double[n * 3];
+    var gap = new double[n * 2];
+
+    foreach (var node in indexes.Keys)
+    {
+        var i = indexes[node] - 1;
+        var i_n = i + n;
+
+        wh[i] = node.Width;
+        wh[i_n] = node.Height;
+        wh[i_n + n] = node == rootNode ? 0.0 : 10.0;
+
+        gap[i] = node == rootNode ? 0.0 : 10.0;
+        gap[i_n] = 0.0;
+    }
+
+    var child = new int[n];
+
+    for (int i = 0; i < n; i++) child[i] = 0;
+
+    var rev = new Dictionary<int, int[]>();
+
+    foreach (var node in children.Keys)
+    {
+        var i = indexes[node] - 1;
+
+        child[i] = children[node].Count();
+
+        var chunk = new List<int>();
+
+        foreach (var c in children[node])
+        {
+            chunk.Add(indexes[c]);
+        }
+
+        rev.Add(indexes[node], chunk.ToArray());
+    }
+
+    var rel = new List<int>(child);
+
+    var l = rev.Keys.ToList<int>();
+    l.Sort();
+    l.ForEach(x => rel.AddRange(rev[x]));
+
+    layout_api(n, wh, gap, rel.ToArray(), indexes[rootNode] - 1, 0, 0, 0.0, 0.0);
+
+    Dictionary<DiagramShape, Point> positions = new Dictionary<DiagramShape, Point>();
+
+    foreach (var node in indexes.Keys)
+    {
+        var i = indexes[node] - 1;
+        positions.Add(node, new Point(wh[i], wh[i + n]));
+        //Console.WriteLine("{0}: {1} @ {2}", i, wh[i], wh[i + n]);
+    }
+
+    return positions;
+}
+
+[System.Runtime.InteropServices.DllImport("lib\\libnonlayeredtidytrees.dll", EntryPoint = "layout_api")]
+static extern void layout_api(int n, double[] wh, double[] whg, int[] children, int rooti,
+            int vertically, int centeredxy, double x, double y);
+```
 
 #### [`RSVanDerPloegLuaLineDrivenLayout`](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/src-pharo/non-layered-tidy-trees-Roassal/RSVanDerPloegLuaLineDrivenLayout.class.st) class
 The following message shows how the abstract framework can be reified,
