@@ -208,7 +208,7 @@ Obtaining the output in the console as a sequence of points:
 14: 168.9333333333333 @ 71.23750000000001
 ```
 For the sake of clarity, the above code has been tested on Ubuntu using the `libnonlayeredtidytrees.so` shared library but we provide
-the counter part for Windows too (please check the artifacts of the latest successful Github workflow at https://github.com/massimo-nocentini/non-layered-tidy-trees.c/actions/workflows/main.yml). The code binds over the [`layout_api`](https://github.com/massimo-nocentini/non-layered-tidy-trees.c/blob/3f354cee2a1268473dafbed6c9fbfca95337b453/src/non-layered-tidy-trees.c#L465) function that
+the counter part for Windows too (please check the artifacts of the latest successful release at https://github.com/massimo-nocentini/non-layered-tidy-trees.c/releases/latest). The code binds over the [`layout_api`](https://github.com/massimo-nocentini/non-layered-tidy-trees.c/blob/3f354cee2a1268473dafbed6c9fbfca95337b453/src/non-layered-tidy-trees.c#L465) function that
 is the API to use the algorithm. Here is a complete C# interface:
 
 ```c#
@@ -260,7 +260,7 @@ private Dictionary<DiagramShape, Point> Layout(Dictionary<DiagramShape, List<Dia
     l.Sort();
     l.ForEach(x => rel.AddRange(rev[x]));
 
-    layout_api(n, wh, gap, rel.ToArray(), indexes[rootNode] - 1, 0, 0, 0.0, 0.0);
+    layout_api(n, wh, gap, rel.ToArray(), indexes[rootNode], 0, 0, 0.0, 0.0);
 
     Dictionary<DiagramShape, Point> positions = new Dictionary<DiagramShape, Point>();
 
