@@ -14,7 +14,7 @@ and it is stressed by the test method
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCompiledMethods-testGrassModelWolfram.svg">
 </p>
 
-The prob of rain having obsersed a wet grass is: 
+That is, given that we have observed a wet grass, than:
 |Prob that rained|Prob that not rained|
 |---|---|
 |<img src="https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-true.svg">|<img src="https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-false.svg">|
