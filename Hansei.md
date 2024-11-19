@@ -8,6 +8,16 @@
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-asUniformWeightsDictionary.svg">
 </p>
 
+
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-collection-asSearchTree.svg">
+</p>
+
+
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-dictionary-asSearchTree.svg">
+</p>
+
 # Case studies
 
 ## Wet grass model
