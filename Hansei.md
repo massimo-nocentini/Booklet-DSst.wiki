@@ -4,8 +4,12 @@
 
 ## Wet grass model
 
-The prob of rain having obsersed a wet grass is:<br>
+The prob of rain having obsersed a wet grass is:
+<center>
 ![](https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-true.svg)
+</center>
 
-otherwise:<br>
+otherwise:
+<center>
 ![](https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-false.svg)
+</center>
