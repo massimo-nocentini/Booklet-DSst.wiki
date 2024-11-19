@@ -1,5 +1,13 @@
 # The language
 
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-hansei.svg">
+</p>
+
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-asUniformWeightsDictionary.svg">
+</p>
+
 # Case studies
 
 ## Wet grass model
