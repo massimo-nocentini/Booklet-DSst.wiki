@@ -15,11 +15,6 @@ and it is stressed by the test method
 </p>
 
 The prob of rain having obsersed a wet grass is: 
-<p align="center">
-<img src="https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-true.svg">
-</p>
-
-otherwise:
-<p align="center">
-<img src="https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-false.svg">
-</p>
+|Prob that rained|Prob that not rained|
+|---|---|
+|<img src="https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-true.svg">|<img src="https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-false.svg">|
