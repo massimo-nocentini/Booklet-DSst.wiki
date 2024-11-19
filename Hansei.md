@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-asUniformWeightsDictionary.svg">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-collection-asSearchTree.svg">
 </p>
 
 
 <p align="center">
-<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-collection-asSearchTree.svg">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-asUniformWeightsDictionary.svg">
 </p>
 
 
