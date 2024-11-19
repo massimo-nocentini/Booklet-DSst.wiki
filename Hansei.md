@@ -6,8 +6,7 @@
 
 The grass model is implemented by the compiled method
 <p align="center">
-<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCompiledMethodOfWetGrassModel.svg
-">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCompiledMethodOfWetGrassModel.svg">
 </p>
 
 
