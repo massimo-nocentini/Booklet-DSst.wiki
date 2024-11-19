@@ -15,8 +15,7 @@ and it is stressed by the test method
 </p>
 
 That is, given that we have observed a wet grass, then the table gives the probability about raining:
-<p align="center">
+
 |Prob that rained|Prob that not rained|
 |---|---|
 |<img src="https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-true.svg">|<img src="https://github.com/massimo-nocentini/wolfram.st/blob/master/images/WolframHanseiTestCase-testGrassModelWolfram-false.svg">|
-</p>
