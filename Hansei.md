@@ -1,8 +1,11 @@
 # The language
 
+## API
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-hansei.svg">
 </p>
+
+## Under the hood
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstHanseiTest-testExportCoreCompiledMethods-collection-asSearchTree.svg">
