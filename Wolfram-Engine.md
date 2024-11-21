@@ -1,1 +1,7 @@
-https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-method.svg
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-test-method.svg">
+</p>
+
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-method.svg">
+</p>
