@@ -1,6 +1,7 @@
 # Binomial
 
-The [`Binomial`](https://reference.wolfram.com/language/ref/Binomial.html.en) function
+The [`Binomial`](https://reference.wolfram.com/language/ref/Binomial.html.en) function is implemented by
+
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-function.svg">
 </p>
