@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/massimo-nocentini/Booklet-DSst/master/images/BookletDSstTest-testVanDerPloeg.svg)
