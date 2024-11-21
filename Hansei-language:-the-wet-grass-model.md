@@ -32,3 +32,5 @@ where the mean after *exact* inference is
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframHanseiTestCase-testGrassModelCloud-mean.svg">
 </p>
+
+as required.
