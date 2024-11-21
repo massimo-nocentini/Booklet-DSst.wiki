@@ -56,8 +56,7 @@ and it is stressed by the test method
 
 That is, given that we have observed a wet grass, then the table gives the probability about raining:
 <p align="center">
-<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframHanseiTestCase-testGrassModelCloud-mean.svg
-">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframHanseiTestCase-testGrassModelCloud-mean.svg">
 </p>
 
 ## Catalan parens
