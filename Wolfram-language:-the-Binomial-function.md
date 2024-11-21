@@ -1,4 +1,3 @@
-# `WolframExpression >> #binomial:`
 
 The [`Binomial`](https://reference.wolfram.com/language/ref/Binomial.html.en) function is implemented by
 
@@ -6,13 +5,13 @@ The [`Binomial`](https://reference.wolfram.com/language/ref/Binomial.html.en) fu
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-function.svg">
 </p>
 
-which is a straightforward translation of the Wolfram definition. Let us show the test method
+which is a straightforward translation of the Wolfram definition. Let us show an example of its usage in the test method
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-test-method.svg">
 </p>
 
-which defines a collection of three symbols to attach a *binomial distribution* with parameter `p` over it,
+which defines a dictionary `bin` of three symbols that denotes a *binomial distribution* with parameter `p` over them,
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial.svg">
@@ -24,4 +23,4 @@ where the method
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-method.svg">
 </p>
 
-fulfill the example.
+fulfills the example.
