@@ -43,6 +43,12 @@ That is, given that we have observed a wet grass, then the table gives the proba
 
 ## Catalan parens
 <p align="center">
-<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframHanseiTestCase-testCatalanParens.svg">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframHanseiTestCase-testCatalanParens-model-method.svg">
+</p>
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframHanseiTestCase-testCatalanParens-test-method.svg">
+</p>
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframHanseiTestCase-testCatalanParens-avg.svg">
 </p>
 
