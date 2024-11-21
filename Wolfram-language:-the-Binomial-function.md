@@ -18,8 +18,10 @@ which defines a collection of three symbols to attach a *binomial distribution* 
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial.svg">
 </p>
 
-where 
+where the method
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-method.svg">
 </p>
+
+fulfill the example.
