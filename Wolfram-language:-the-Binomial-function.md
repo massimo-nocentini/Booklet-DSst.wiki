@@ -1,4 +1,4 @@
-# Binomial
+# `WolframExpression >> #binomial:`
 
 The [`Binomial`](https://reference.wolfram.com/language/ref/Binomial.html.en) function is implemented by
 
