@@ -12,10 +12,14 @@ which is a straightforward translation of the Wolfram definition. Let us show th
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-test-method.svg">
 </p>
 
-<p align="center">
-<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-method.svg">
-</p>
+which defines a collection of three symbols to attach a *binomial distribution* with parameter `p` over it,
 
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial.svg">
+</p>
+
+where 
+
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-method.svg">
 </p>
