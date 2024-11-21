@@ -5,3 +5,7 @@
 <p align="center">
 <img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial-method.svg">
 </p>
+
+<p align="center">
+<img src="https://github.com/massimo-nocentini/Booklet-DSst/blob/master/images/BookletDSstWolframCoreTestCase-testBinomial-binomial.svg">
+</p>
