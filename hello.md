@@ -3,11 +3,11 @@
 
 Some images:
 
-![](BookletDSstHanseiTest-testExportCompiledMethods-testGrassModelWolfram.svg)
-![](BookletDSstHanseiTest-testExportCompiledMethods-wetgrassmodel.svg)
-![](BookletDSstHanseiTest-testExportCoreCompiledMethods-asUniformWeightsDictionary.svg)
-![](BookletDSstHanseiTest-testExportCoreCompiledMethods-collection-asSearchTree.svg)
-![](BookletDSstHanseiTest-testExportCoreCompiledMethods-dictionary-asSearchTree.svg)
-![](BookletDSstHanseiTest-testExportCoreCompiledMethods-hansei.svg)
-![](WolframHanseiTestCase-testGrassModel-false.svg)
-![](WolframHanseiTestCase-testGrassModel-true.svg)
+![](images/BookletDSstHanseiTest-testExportCompiledMethods-testGrassModelWolfram.svg)
+![](images/BookletDSstHanseiTest-testExportCompiledMethods-wetgrassmodel.svg)
+![](images/BookletDSstHanseiTest-testExportCoreCompiledMethods-asUniformWeightsDictionary.svg)
+![](images/BookletDSstHanseiTest-testExportCoreCompiledMethods-collection-asSearchTree.svg)
+![](images/BookletDSstHanseiTest-testExportCoreCompiledMethods-dictionary-asSearchTree.svg)
+![](images/BookletDSstHanseiTest-testExportCoreCompiledMethods-hansei.svg)
+![](images/WolframHanseiTestCase-testGrassModel-false.svg)
+![](images/WolframHanseiTestCase-testGrassModel-true.svg)
