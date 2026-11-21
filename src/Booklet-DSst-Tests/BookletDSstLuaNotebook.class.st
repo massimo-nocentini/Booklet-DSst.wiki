@@ -23,7 +23,7 @@ as an empty dictionary.
 
 ""
 
-Smalltalk os current lineEnding .
+OSPlatform current lineEnding .
 
 "" Here is some code
 

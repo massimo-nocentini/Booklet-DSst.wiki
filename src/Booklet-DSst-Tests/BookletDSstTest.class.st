@@ -274,12 +274,12 @@ via a VM plugin.
 	"## Pdf shapes"
 
 	((FileSystem root / 'Users' / 'mn' / 'Downloads'
-	  / 'PBE-2022-03-26-index.pdf') asFileReference asPdf pages at: 288)
-		asGroup.
+	  / 'PBE-2022-03-26-index.pdf') asFileReference asPdf pageAt: 288)
+		asRoassalShape asGroup.
 
-	"Pay attention to the new tabs in the Calypso browser"
+	"The examples of LibPoppler draw the pages of a PDF on a Roassal canvas"
 
-	(LibPopplerTestCase >> #examplePBE_objectModel)
+	(PopplerExamples class >> #exampleGrid)
 		browse;
 		itself: 'Have a look at the other methods too.'.
 
