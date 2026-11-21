@@ -279,7 +279,7 @@ static extern void layout_api(int n, double[] wh, double[] whg, int[] children, 
             int vertically, int centeredxy, double x, double y);
 ```
 
-#### [`RSVanDerPloegLuaLineDrivenLayout`](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/src-pharo/non-layered-tidy-trees-Roassal/RSVanDerPloegLuaLineDrivenLayout.class.st) class
+#### [`RSVanDerPloegLuaLineDrivenLayout`](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/src-pharo/NonLayeredTidyTrees-Roassal/RSVanDerPloegLuaLineDrivenLayout.class.st) class
 The following message shows how the abstract framework can be reified,
 
 ![](https://github.com/massimo-nocentini/non-layered-tidy-trees.st/blob/master/images/NonLayeredTidyTreesTest-testExportCompiledMethods-RSVanDerPloegLuaLineDrivenLayout-on-edges-.svg)
